@@ -1,0 +1,90 @@
+[
+  {
+    "id": "list-1",
+    "title": "杨丽萍艺术空间·十面埋伏",
+    "image": "./images/list/list-06.jpg",
+    "category": "作品",
+    "year": "",
+    "description": ""
+  },
+  {
+    "id": "list-2",
+    "title": "美的央视春晚·倒计时TV",
+    "image": "./images/list/list-05.jpg",
+    "category": "作品",
+    "year": "",
+    "description": ""
+  },
+  {
+    "id": "list-3",
+    "title": "HONOR WATCH KV·HONOR V20 网页",
+    "image": "./images/list/list-03.jpg",
+    "category": "作品",
+    "year": "",
+    "description": ""
+  },
+  {
+    "id": "list-5",
+    "title": "腾讯急救ADE公益广告",
+    "image": "./images/list/list-07.jpg",
+    "category": "作品",
+    "year": "",
+    "description": ""
+  },
+  {
+    "id": "list-6",
+    "title": "越秀西湖花市龙年插画装置",
+    "image": "./images/list/list-08.jpg",
+    "category": "作品",
+    "year": "",
+    "description": ""
+  },
+  {
+    "id": "list-7",
+    "title": "MIAOJIESI妙洁丝植萃内衣洁净液包装",
+    "image": "./images/list/list-09.jpg",
+    "category": "作品",
+    "year": "",
+    "description": ""
+  },
+  {
+    "id": "list-8",
+    "title": "立白果醋洗洁精包装设计",
+    "image": "./images/list/list-10.jpg",
+    "category": "作品",
+    "year": "",
+    "description": ""
+  },
+  {
+    "id": "list-9",
+    "title": "王老吉凉茶包装",
+    "image": "./images/list/list-11.jpg",
+    "category": "作品",
+    "year": "",
+    "description": ""
+  },
+  {
+    "id": "list-10",
+    "title": "JJZ究匠子包装",
+    "image": "./images/list/list-12.jpg",
+    "category": "作品",
+    "year": "",
+    "description": ""
+  },
+  {
+    "id": "list-11",
+    "title": "Motion Design",
+    "image": "./images/list/list-13.jpg",
+    "category": "作品",
+    "year": "",
+    "description": ""
+  },
+  {
+    "id": "list-hitachi",
+    "title": "日立电梯主视觉",
+    "category": "作品",
+    "year": "",
+    "description": "",
+    "image": "./images/details/project-11.jpg"
+  }
+]

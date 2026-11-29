@@ -1,0 +1,113 @@
+{
+  "about": "个人介绍待补充。",
+  "services": [
+    "服务内容待补充"
+  ],
+  "email": "",
+  "projects": [
+    {
+      "id": "collection1-03",
+      "title": "作品集-18",
+      "category": "作品",
+      "year": "",
+      "description": "",
+      "image": "./images/collection1/work-03.jpg"
+    },
+    {
+      "id": "collection1-04",
+      "title": "十面埋伏1",
+      "category": "作品",
+      "year": "",
+      "description": "",
+      "image": "./images/collection1/work-04.png"
+    },
+    {
+      "id": "collection1-06",
+      "title": "未标题-5-31",
+      "category": "作品",
+      "year": "",
+      "description": "",
+      "image": "./images/collection1/work-06.jpg"
+    },
+    {
+      "id": "collection1-07",
+      "title": "美的央视春晚倒计时",
+      "category": "作品",
+      "year": "",
+      "description": "",
+      "image": "./images/collection1/midea-cover.png"
+    },
+    {
+      "id": "collection1-08",
+      "title": "未标题-5-34",
+      "category": "作品",
+      "year": "",
+      "description": "",
+      "image": "./images/collection1/work-08.jpg"
+    },
+    {
+      "id": "collection1-09",
+      "title": "未标题-5-35",
+      "category": "作品",
+      "year": "",
+      "description": "",
+      "image": "./images/collection1/work-09.jpg"
+    },
+    {
+      "id": "collection1-14",
+      "title": "未标题-5-41",
+      "category": "作品",
+      "year": "",
+      "description": "",
+      "image": "./images/collection1/work-14.jpg"
+    },
+    {
+      "id": "collection1-15",
+      "title": "未标题-5-42",
+      "category": "作品",
+      "year": "",
+      "description": "",
+      "image": "./images/collection1/work-15.jpg"
+    },
+    {
+      "id": "collection1-16",
+      "title": "未标题-5-43",
+      "category": "作品",
+      "year": "",
+      "description": "",
+      "image": "./images/collection1/work-16.jpg"
+    },
+    {
+      "id": "collection1-17",
+      "title": "未标题-5-44",
+      "category": "作品",
+      "year": "",
+      "description": "",
+      "image": "./images/collection1/work-17.jpg"
+    },
+    {
+      "id": "collection1-18",
+      "title": "未标题-5-45",
+      "category": "作品",
+      "year": "",
+      "description": "",
+      "image": "./images/collection1/work-18.jpg"
+    },
+    {
+      "id": "collection1-19",
+      "title": "未标题-5-46",
+      "category": "作品",
+      "year": "",
+      "description": "",
+      "image": "./images/collection1/work-19.jpg"
+    },
+    {
+      "id": "collection-hitachi",
+      "title": "日立电梯主视觉",
+      "category": "作品",
+      "year": "",
+      "description": "",
+      "image": "./images/collection1/hitachi-cover.png"
+    }
+  ]
+}
